@@ -1,7 +1,7 @@
 import SectionLayout from '../../../components/content/SectionLayout.jsx'
-import VideoEmbed from '../../../components/content/VideoEmbed.jsx'
 import TipBlock from '../../../components/content/TipBlock.jsx'
 import MovementList from '../../../components/content/MovementList.jsx'
+import MovementSequence from '../../../components/content/MovementSequence.jsx'
 
 const ALL_MOVEMENTS = [
   { chinese: '起势', pinyin: 'Qǐ Shì', english: 'Commencing Form' },
@@ -34,44 +34,38 @@ export default function Linking() {
   return (
     <SectionLayout>
       <h2>Linking All 24 Movements</h2>
-      <p>
-        Now that you have learned each movement individually, it is time to practice
-        the complete form as one continuous flow. The entire 24-Form takes approximately
-        5-6 minutes to perform. The challenge is no longer remembering postures — it is
-        maintaining quality, continuity, and presence throughout the entire sequence.
-      </p>
 
-      <VideoEmbed videoId="mDwAf0mBPNc" title="Complete 24-Form Tai Chi Demonstration" />
+      <MovementSequence
+        title="The Arc of the Form"
+        steps={[
+          { pose: 'wuji', label: 'Commence' },
+          { pose: 'bow', label: 'Movement' },
+          { pose: 'wuji', label: 'Close' },
+        ]}
+      />
+
+      <p>
+        The complete form takes 5-6 minutes. The challenge is no longer remembering
+        postures — it is maintaining quality, continuity, and presence throughout.
+      </p>
 
       <h3>Complete Movement List</h3>
       <MovementList movements={ALL_MOVEMENTS} startNumber={1} />
 
       <h3>Practice Strategy</h3>
-      <ol>
-        <li>First, practice the form in sections (1-6, 7-11, 12-17, 18-24)</li>
-        <li>Run each section three times on its own before connecting to previous material</li>
-        <li>Then link adjacent sections together, focusing on smooth transitions</li>
-        <li>Finally, perform the complete form without stopping</li>
-        <li>Use music or a timer to maintain a consistent 5-6 minute pace</li>
-      </ol>
-
-      <h3>Key Principles for the Complete Form</h3>
       <ul>
-        <li>Maintain a consistent speed throughout — do not rush easy parts or slow on hard parts</li>
-        <li>Breathing should remain natural and continuous, never held or forced</li>
-        <li>The head stays at a constant height — no bobbing up and down between postures</li>
-        <li>Every transition is part of the form — there are no empty moments between postures</li>
+        <li>Practice in sections first (1-6, 7-11, 12-17, 18-24)</li>
+        <li>Run each section 3 times before linking to the next</li>
+        <li>Maintain consistent speed — do not rush easy parts</li>
+        <li>Every transition is part of the form — no empty moments</li>
       </ul>
 
       <TipBlock variant="tip" title="Transitions Matter Most">
-        The transitions between movements matter as much as the movements themselves.
-        Every moment is Tai Chi — there are no resting points. The quality of your form
-        is revealed in how smoothly one movement flows into the next.
+        The quality of your form is revealed in how smoothly one movement flows into the next. Every moment is Tai Chi.
       </TipBlock>
-      <TipBlock variant="tip" title="Daily Practice Schedule">
-        Aim to practice the complete form at least once daily. Many practitioners perform
-        it two or three times in succession — each repetition deepens awareness and
-        reveals new details to refine.
+
+      <TipBlock variant="tip" title="Daily Practice">
+        Aim for the complete form at least once daily. Two or three repetitions deepen awareness further.
       </TipBlock>
     </SectionLayout>
   )

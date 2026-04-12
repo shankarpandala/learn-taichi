@@ -2,20 +2,27 @@ import SectionLayout from '../../../components/content/SectionLayout.jsx'
 import VideoEmbed from '../../../components/content/VideoEmbed.jsx'
 import TipBlock from '../../../components/content/TipBlock.jsx'
 import ChineseTermBlock from '../../../components/content/ChineseTermBlock.jsx'
+import MovementSequence from '../../../components/content/MovementSequence.jsx'
 
 export default function S1Brocade1To4() {
   return (
     <SectionLayout>
-      <h2>Eight Pieces of Brocade: Pieces 1 through 4</h2>
+      <h2>Eight Pieces of Brocade: Pieces 1-4</h2>
 
       <p>
-        The <strong>Baduanjin</strong> (八段锦), or Eight Pieces of Brocade, is
-        one of the oldest and most widely practiced Qigong sets in China, with
-        a documented history spanning over 800 years. Each piece targets a
-        specific organ system according to traditional Chinese medicine, and
-        together they form a complete health-maintenance routine that can be
-        performed in ten to fifteen minutes.
+        The <strong>Baduanjin</strong> (八段锦) is one of China's oldest Qigong sets.
+        Each piece targets a specific organ system. The full routine takes 10-15 minutes.
       </p>
+
+      <MovementSequence
+        title="Pieces 1 through 4"
+        steps={[
+          { pose: 'embrace', label: 'Piece 1', note: 'Hold Up Heaven' },
+          { pose: 'bow', label: 'Piece 2', note: 'Draw the Bow' },
+          { pose: 'wuji', label: 'Piece 3', note: 'Raise One Hand' },
+          { pose: 'horse', label: 'Piece 4', note: 'Look Behind' },
+        ]}
+      />
 
       <ChineseTermBlock
         title="Pieces 1 through 4"
@@ -48,78 +55,42 @@ export default function S1Brocade1To4() {
       />
 
       <h3>Piece 1: Two Hands Hold Up the Sky</h3>
-
       <p>
-        Stand in Wuji posture with feet shoulder-width apart. Interlace your
-        fingers in front of your lower abdomen, palms facing up. On an inhale,
-        slowly raise your hands overhead, turning the palms to face the sky as
-        your arms straighten. Stretch gently upward through your fingertips
-        while pressing your feet into the ground. Hold for a breath, then
-        exhale as you lower the hands back to the starting position. This
-        movement stretches the entire torso and regulates the{' '}
-        <strong>Sanjiao</strong> (Triple Burner), which in TCM governs fluid
-        metabolism across the upper, middle, and lower body cavities.
+        Interlace fingers, raise palms overhead toward the sky on inhale.
+        Stretch upward through fingertips, press feet into the ground. Regulates the Sanjiao.
       </p>
 
-      <h3>Piece 2: Drawing the Bow to Shoot the Eagle</h3>
-
+      <h3>Piece 2: Drawing the Bow</h3>
       <p>
-        Step out into a wide horse stance. Cross your arms in front of your
-        chest with the left arm on the outside. Extend the left hand outward
-        as though pushing a bow, with the index finger and thumb extended and
-        the other fingers curled. Simultaneously draw the right hand back to
-        the right as if pulling a bowstring, elbow driving backward. Your gaze
-        follows the extended left hand. Return to center and repeat on the
-        opposite side. This piece opens the chest and stretches the muscles
-        between the ribs, directly benefiting the <strong>Lungs</strong> and
-        improving respiratory capacity.
+        Wide horse stance. Push one hand out (bow hand), pull the other back (string hand).
+        Opens the chest and benefits the Lungs.
       </p>
 
       <h3>Piece 3: Separate Heaven and Earth</h3>
-
       <p>
-        Begin with both hands at the level of your stomach, palms facing up.
-        On an inhale, press one hand upward above your head with the palm
-        facing the sky, while pressing the other hand downward beside your hip
-        with the palm facing the earth. Stretch in both directions as though
-        gently pulling taffy between your hands. Return both hands to the
-        center and repeat on the other side. This opposing stretch massages
-        the internal organs and is said to harmonize the{' '}
-        <strong>Spleen and Stomach</strong>, improving digestion and nutrient
-        absorption.
+        One palm presses up, the other presses down — stretch in both directions.
+        Harmonizes Spleen and Stomach, improves digestion.
       </p>
 
       <h3>Piece 4: Wise Owl Gazes Backward</h3>
-
       <p>
-        Stand in Wuji posture with arms relaxed at your sides. On a slow
-        exhale, turn your head to look behind you over one shoulder while
-        simultaneously rotating your torso slightly. Keep your hips facing
-        forward and your weight evenly distributed. Turn only as far as is
-        comfortable, then inhale as you return to center. Repeat on the other
-        side. This piece addresses the <strong>five fatigues and seven
-        injuries</strong> mentioned in TCM, calming the Heart and releasing
-        tension accumulated in the neck, shoulders, and upper back.
+        Turn head slowly to look behind you. Hips stay forward. Releases neck and shoulder tension.
       </p>
 
       <TipBlock variant="warning" title="Do Not Force the Turn">
-        In Piece 4, the rotation should come primarily from the cervical and
-        thoracic spine. Never jerk your head or force the twist beyond your
-        natural range. Over time, your range of motion will increase
-        naturally as the muscles and fascia release.
+        In Piece 4, rotate from the spine — never jerk your head. Range improves naturally over time.
       </TipBlock>
 
       <TipBlock variant="tip" title="Breathing Rhythm">
-        For all eight pieces, synchronize your breath with the movement.
-        Generally, inhale during the expanding or rising phase and exhale
-        during the contracting or lowering phase. If coordinating breath
-        and movement feels difficult at first, simply breathe naturally and
-        let the synchronization develop over weeks of practice.
+        Inhale on the expanding/rising phase, exhale on contracting/lowering. If that feels
+        difficult, just breathe naturally — synchronization will come.
       </TipBlock>
 
       <VideoEmbed
         videoId="3G-ZwMFM2Yk"
-        title="Baduanjin - Eight Brocades Part 1"
+        title="Baduanjin - Eight Brocades Demonstration"
+        start={0}
+        end={300}
       />
     </SectionLayout>
   )
