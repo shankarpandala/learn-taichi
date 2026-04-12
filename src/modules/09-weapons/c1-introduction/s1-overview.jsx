@@ -1,7 +1,7 @@
 import SectionLayout from '../../../components/content/SectionLayout.jsx'
-import VideoEmbed from '../../../components/content/VideoEmbed.jsx'
 import TipBlock from '../../../components/content/TipBlock.jsx'
 import ChineseTermBlock from '../../../components/content/ChineseTermBlock.jsx'
+import PoseIllustration from '../../../components/content/PoseIllustration.jsx'
 
 export default function S1Overview() {
   return (
@@ -9,51 +9,25 @@ export default function S1Overview() {
       <h2>Tai Chi Weapons: An Overview</h2>
 
       <p>
-        Weapons training is a traditional and deeply rewarding branch of
-        Tai Chi practice. In the classical curriculum, weapons are not
-        separate arts but direct extensions of the empty-hand principles
-        you have already been developing. The weapon becomes part of your
-        body, and the same requirements of relaxation, root, waist-driven
-        movement, and intent apply — amplified and clarified by the tool
-        in your hands.
+        Weapons are direct extensions of empty-hand principles. The same
+        requirements of relaxation, root, waist-driven movement, and intent
+        apply — amplified by the tool in your hands.
       </p>
+
+      <PoseIllustration
+        pose="swordStance"
+        label="Sword Stance"
+        caption="The weapon becomes part of your body — extending awareness beyond your fingertips"
+        color="indigo"
+      />
 
       <h3>Why Train with Weapons?</h3>
 
-      <p>
-        Adding a weapon to your practice accelerates your understanding of
-        body mechanics in ways that empty-hand training alone cannot:
-      </p>
-
       <ul>
-        <li>
-          <strong>Extended awareness:</strong> A sword or staff forces you
-          to project your intent and energy beyond your fingertips to the
-          tip of the weapon, developing a longer and more refined sense of
-          reach and spatial awareness.
-        </li>
-        <li>
-          <strong>Structural feedback:</strong> Any misalignment in your
-          posture is immediately amplified by the weight and length of the
-          weapon. You will feel errors you could previously hide.
-        </li>
-        <li>
-          <strong>Wrist and grip development:</strong> Weapons training
-          builds strength and dexterity in the hands, wrists, and forearms
-          while maintaining the relaxed quality essential to Tai Chi.
-        </li>
+        <li><strong>Extended awareness:</strong> Project intent to the weapon's tip.</li>
+        <li><strong>Structural feedback:</strong> Misalignment is immediately amplified by weight and length.</li>
+        <li><strong>Wrist development:</strong> Builds strength while maintaining relaxed quality.</li>
       </ul>
-
-      <h3>Where to Begin</h3>
-
-      <p>
-        Most teachers recommend starting weapons training only after you
-        have a solid foundation in at least one empty-hand form. The
-        traditional starting weapon is the <strong>straight sword</strong>{' '}
-        (剑, jiàn), though some schools begin with a simple wooden stick
-        or staff (棍, gùn) because it is symmetrical and forgiving of
-        beginner mistakes.
-      </p>
 
       <ChineseTermBlock
         title="Common Tai Chi Weapons"
@@ -67,15 +41,9 @@ export default function S1Overview() {
       />
 
       <TipBlock variant="tip" title="Start with a Practice Weapon">
-        Begin with a lightweight wooden or foam practice weapon before
-        progressing to metal. This protects you and your training
-        environment while you develop basic control and coordination.
+        Begin with a lightweight wooden or foam practice weapon. This
+        protects you and your environment while you develop basic control.
       </TipBlock>
-
-      <VideoEmbed
-        videoId="bcpelNJTDbY"
-        title="Tai Chi Weapons Introduction"
-      />
     </SectionLayout>
   )
 }

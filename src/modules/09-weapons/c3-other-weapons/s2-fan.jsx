@@ -1,7 +1,7 @@
 import SectionLayout from '../../../components/content/SectionLayout.jsx'
-import VideoEmbed from '../../../components/content/VideoEmbed.jsx'
 import TipBlock from '../../../components/content/TipBlock.jsx'
-import ChineseTermBlock from '../../../components/content/ChineseTermBlock.jsx'
+import PoseIllustration from '../../../components/content/PoseIllustration.jsx'
+import MovementSequence from '../../../components/content/MovementSequence.jsx'
 
 export default function S2Fan() {
   return (
@@ -9,71 +9,42 @@ export default function S2Fan() {
       <h2>Tai Chi Fan</h2>
 
       <p>
-        The Tai Chi fan (太极扇, tàijí shàn) is one of the most visually
-        striking weapons in the Tai Chi repertoire. The folding fan has a
-        long history in Chinese martial arts — what appears to be a simple
-        accessory of scholars and nobility was, in practice, a concealed
-        weapon capable of blocking, striking, and trapping. Today, Tai Chi
-        fan forms are among the most popular routines worldwide.
+        One of the most visually striking weapons. The folding fan was a
+        concealed weapon of scholars — capable of blocking, striking, and
+        trapping. Today, fan forms are among the most popular routines worldwide.
       </p>
 
-      <h3>Historical Context</h3>
+      <PoseIllustration
+        pose="swordStance"
+        label="Fan Form"
+        caption="Elegance combined with martial intent — open, close, strike"
+        color="rose"
+      />
 
-      <p>
-        The martial use of the fan dates back centuries in China. Because
-        fans were carried openly by educated people as everyday objects,
-        they served as ideal concealed weapons. A steel-ribbed fan could
-        block a blade strike, and its edge could deliver a cutting blow
-        to vulnerable targets. This heritage of elegance combined with
-        lethality gives fan forms their unique character.
-      </p>
+      <MovementSequence
+        title="Open and Close Mechanics"
+        color="rose"
+        steps={[
+          { pose: 'wardOff', label: 'Open', note: 'Block, shield, slash with outer edge' },
+          { pose: 'bow', label: 'Closed', note: 'Thrust, poke pressure points, trap' },
+          { pose: 'wardOff', label: 'Snap Open', note: 'The snap itself is a technique' },
+          { pose: 'embrace', label: 'Transition', note: 'Cover follow-up movements' },
+        ]}
+      />
 
-      <h3>Open and Close Mechanics</h3>
-
-      <p>
-        The defining feature of fan technique is the interplay between
-        the open and closed positions:
-      </p>
+      <h3>Fan Positions</h3>
 
       <ul>
-        <li>
-          <strong>Open fan:</strong> Used for blocking, shielding, slashing
-          with the outer edge, and creating visual misdirection. The snap
-          of the fan opening can also serve as a distraction.
-        </li>
-        <li>
-          <strong>Closed fan:</strong> Functions like a short stick for
-          thrusting, poking pressure points, and trapping an opponent's
-          wrist or weapon. The closed fan is compact and precise.
-        </li>
-        <li>
-          <strong>Transition:</strong> The moment of opening or closing is
-          itself a technique — the snapping motion can strike, deflect,
-          or create enough noise and visual disruption to cover a follow-up
-          movement.
-        </li>
+        <li><strong>Open:</strong> Blocking, shielding, slashing with outer edge, visual misdirection.</li>
+        <li><strong>Closed:</strong> Functions like a short stick for thrusting, trapping wrists.</li>
+        <li><strong>Transition:</strong> The snap of opening/closing can strike, deflect, or distract.</li>
       </ul>
 
       <TipBlock variant="tip" title="Choosing a Practice Fan">
-        Martial arts fans designed for Tai Chi practice have reinforced
-        bamboo or plastic ribs and produce a satisfying snap when opened.
-        Avoid decorative paper fans, which will not survive the demands
-        of practice. A good practice fan should feel solid when closed and
-        open crisply with a flick of the wrist.
+        Use a martial arts fan with reinforced bamboo or plastic ribs. Avoid
+        decorative paper fans. A good fan should feel solid when closed and
+        snap crisply when opened.
       </TipBlock>
-
-      <p>
-        Fan forms blend the flowing character of Tai Chi with dramatic
-        flourishes that make them a joy to perform and watch. They are
-        an excellent choice for practitioners who want to explore weapons
-        training with something lighter and more accessible than a sword
-        or saber.
-      </p>
-
-      <VideoEmbed
-        videoId="bcpelNJTDbY"
-        title="Tai Chi Fan"
-      />
     </SectionLayout>
   )
 }

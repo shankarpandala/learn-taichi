@@ -3,14 +3,24 @@ import { useState } from 'react'
 /**
  * Lazy-loading YouTube embed with privacy-enhanced mode.
  * Shows a thumbnail with play button; loads iframe only on click.
+ * Supports start/end timestamps for short, specific clips.
+ *
+ * @param {string} videoId - YouTube video ID
+ * @param {string} [title] - accessible label
+ * @param {string} [playlistId] - YouTube playlist ID (alternative to videoId)
+ * @param {number} [start] - start time in seconds
+ * @param {number} [end] - end time in seconds
  */
-export default function VideoEmbed({ videoId, title = 'Video', playlistId }) {
+export default function VideoEmbed({ videoId, title = 'Video', playlistId, start, end }) {
   const [loaded, setLoaded] = useState(false)
 
   const thumbnailUrl = `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`
+  const params = new URLSearchParams({ autoplay: '1', rel: '0' })
+  if (start != null) params.set('start', String(start))
+  if (end != null) params.set('end', String(end))
   const embedUrl = playlistId
     ? `https://www.youtube-nocookie.com/embed/videoseries?list=${playlistId}&autoplay=1`
-    : `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`
+    : `https://www.youtube-nocookie.com/embed/${videoId}?${params.toString()}`
 
   return (
     <div className="my-6">

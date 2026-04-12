@@ -1,8 +1,8 @@
 import SectionLayout from '../../../components/content/SectionLayout.jsx'
-import VideoEmbed from '../../../components/content/VideoEmbed.jsx'
 import TipBlock from '../../../components/content/TipBlock.jsx'
 import ChineseTermBlock from '../../../components/content/ChineseTermBlock.jsx'
-import MovementList from '../../../components/content/MovementList.jsx'
+import MovementSequence from '../../../components/content/MovementSequence.jsx'
+import PoseIllustration from '../../../components/content/PoseIllustration.jsx'
 
 export default function S1PengLuJiAn() {
   return (
@@ -10,67 +10,44 @@ export default function S1PengLuJiAn() {
       <h2>The Four Primary Energies</h2>
 
       <p>
-        The eight energies (Ba Jin) form the martial heart of Tai Chi. The first
-        four — Peng, Lu, Ji, and An — are considered the primary or cardinal
-        energies. Every movement in any Tai Chi form can be understood as an
-        expression of one or more of these forces. Mastering them transforms Tai
-        Chi from choreography into a living, responsive art.
+        The first four of the eight energies (Ba Jin) are the cardinal forces
+        of Tai Chi. Every movement expresses one or more of them.
       </p>
 
       <ChineseTermBlock
         title="The Four Primary Energies"
         terms={[
-          { chinese: '掤', pinyin: 'Péng', english: 'Ward Off', extra: 'Expanding, outward energy — like an inflated ball that cannot be compressed', extraLabel: 'Direction' },
-          { chinese: '捋', pinyin: 'Lǚ', english: 'Roll Back', extra: 'Yielding, redirecting energy — draws incoming force sideways and down', extraLabel: 'Direction' },
-          { chinese: '挤', pinyin: 'Jǐ', english: 'Press', extra: 'Forward, squeezing energy — delivered with both hands working together', extraLabel: 'Direction' },
-          { chinese: '按', pinyin: 'Àn', english: 'Push', extra: 'Downward then forward energy — uproots the opponent with a two-handed press', extraLabel: 'Direction' },
+          { chinese: '掤', pinyin: 'Péng', english: 'Ward Off', extra: 'Expanding, outward energy — like an inflated ball', extraLabel: 'Direction' },
+          { chinese: '捋', pinyin: 'Lǚ', english: 'Roll Back', extra: 'Yielding, redirecting energy — draws force sideways and down', extraLabel: 'Direction' },
+          { chinese: '挤', pinyin: 'Jǐ', english: 'Press', extra: 'Forward, squeezing energy — both hands working together', extraLabel: 'Direction' },
+          { chinese: '按', pinyin: 'Àn', english: 'Push', extra: 'Downward then forward energy — uproots the opponent', extraLabel: 'Direction' },
         ]}
       />
 
-      <VideoEmbed videoId="bcpelNJTDbY" title="The Four Primary Energies" />
+      <MovementSequence
+        title="The Peng-Lu-Ji-An Cycle"
+        color="emerald"
+        steps={[
+          { pose: 'wardOff', label: 'Peng', note: 'Ward Off — expand outward' },
+          { pose: 'embrace', label: 'Lu', note: 'Roll Back — yield and redirect' },
+          { pose: 'pushHands', label: 'Ji', note: 'Press — squeeze forward' },
+          { pose: 'bow', label: 'An', note: 'Push — sink then uproot' },
+        ]}
+      />
 
-      <h3>Understanding Each Energy</h3>
-
-      <p>
-        <strong>Peng</strong> is the most fundamental energy. It is an expansive,
-        buoyant force present in every posture. Without Peng, the body collapses
-        under incoming pressure. Think of it as a sphere of resilience that
-        surrounds your frame at all times.
-      </p>
-
-      <p>
-        <strong>Lu</strong> is the art of yielding without losing contact. When
-        force arrives, Lu redirects it past your center, turning the opponent's
-        strength into emptiness. The torso rotates while the arms guide the
-        incoming energy aside.
-      </p>
-
-      <p>
-        <strong>Ji</strong> combines two forces into one. Typically the rear hand
-        presses into the wrist or forearm of the lead hand, creating a focused
-        forward surge. It is used after Lu has disrupted the opponent's balance.
-      </p>
-
-      <p>
-        <strong>An</strong> sinks first, then pushes forward and slightly upward,
-        uprooting the opponent. Both palms press outward from the chest, powered
-        by the legs and waist rather than the arms alone.
-      </p>
-
-      <h3>Training the Four Energies</h3>
+      <h3>Key Qualities</h3>
 
       <ul>
-        <li><strong>Single-hand Peng drill:</strong> With a partner, maintain Ward Off position while they push gently. Learn to absorb force through structure, not muscle.</li>
-        <li><strong>Four-direction push hands:</strong> The classic circle of Peng, Lu, Ji, An practiced with a partner builds sensitivity to each transition.</li>
-        <li><strong>Solo form awareness:</strong> As you practice any form, label each posture's dominant energy. This deepens understanding beyond the physical shape.</li>
+        <li><strong>Peng:</strong> Buoyant, resilient. Present in every posture as your structural foundation.</li>
+        <li><strong>Lu:</strong> Yields without losing contact. The torso turns while arms guide force aside.</li>
+        <li><strong>Ji:</strong> Rear hand presses into lead forearm, creating a focused forward surge.</li>
+        <li><strong>An:</strong> Sinks first, then pushes forward. Powered by legs and waist, not arms.</li>
       </ul>
 
       <TipBlock variant="tip" title="Peng Is Always Present">
-        <p>
-          Even when you express Lu, Ji, or An, a foundation of Peng energy must
-          remain in your structure. Without Peng, the body becomes limp and
-          vulnerable. Think of Peng as the constant hum beneath every melody.
-        </p>
+        Even when expressing Lu, Ji, or An, Peng energy must remain in your
+        structure. Without it, the body collapses. Peng is the constant hum
+        beneath every melody.
       </TipBlock>
 
       <blockquote>

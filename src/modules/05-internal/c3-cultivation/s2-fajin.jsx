@@ -1,8 +1,7 @@
 import SectionLayout from '../../../components/content/SectionLayout.jsx'
-import VideoEmbed from '../../../components/content/VideoEmbed.jsx'
 import TipBlock from '../../../components/content/TipBlock.jsx'
 import ChineseTermBlock from '../../../components/content/ChineseTermBlock.jsx'
-import MovementList from '../../../components/content/MovementList.jsx'
+import MovementSequence from '../../../components/content/MovementSequence.jsx'
 
 export default function S2Fajin() {
   return (
@@ -10,12 +9,10 @@ export default function S2Fajin() {
       <h2>Fajin: Explosive Power in Tai Chi</h2>
 
       <p>
-        Fajin (发劲) is the sudden, explosive release of whole-body power that
-        distinguishes Tai Chi as a martial art. Unlike brute muscular force,
-        Fajin is generated through precise coordination of the entire kinetic
-        chain — originating from the ground, traveling through the legs, directed
-        by the waist, and expressed through the hands. It is often described as
-        a whip crack: relaxed and soft until the instant of release.
+        Fajin (发劲) is the sudden, whole-body power release that distinguishes
+        Tai Chi as a martial art. It originates from the ground, travels through
+        the legs, is directed by the waist, and expressed through the hands —
+        like a whip crack.
       </p>
 
       <ChineseTermBlock
@@ -28,51 +25,35 @@ export default function S2Fajin() {
         ]}
       />
 
-      <VideoEmbed videoId="bcpelNJTDbY" title="Understanding Fajin" />
+      <MovementSequence
+        title="The Fajin Release Chain"
+        color="red"
+        steps={[
+          { pose: 'wuji', label: 'Root', note: 'Feet press into the ground' },
+          { pose: 'horse', label: 'Load', note: 'Legs act as springs' },
+          { pose: 'bow', label: 'Direct', note: 'Waist rotates and amplifies' },
+          { pose: 'pushHands', label: 'Release', note: 'Arms release like a whip tip' },
+        ]}
+      />
 
-      <h3>The Mechanics of Fajin</h3>
-
-      <ol>
-        <li><strong>Root into the ground:</strong> Power begins at the feet. The rear foot presses into the earth, creating a reactive force that travels upward.</li>
-        <li><strong>Transfer through the legs:</strong> The legs act as springs, converting the ground reaction force into upward and forward momentum.</li>
-        <li><strong>Governed by the waist:</strong> The waist (yao) rotates to amplify and direct the force. Without waist involvement, the power is fragmented.</li>
-        <li><strong>Expressed through the extremities:</strong> The arms and hands remain relaxed until the final instant, when the accumulated force is released like the tip of a cracking whip.</li>
-      </ol>
-
-      <h3>Prerequisites for Fajin Training</h3>
-
-      <p>
-        Fajin cannot be rushed. It requires years of dedicated practice in soft,
-        slow form work to develop the necessary relaxation (Song), root, and
-        whole-body connection. Attempting Fajin without this foundation results
-        in stiff, muscular striking that can damage joints and contradicts Tai
-        Chi principles.
-      </p>
+      <h3>Prerequisites</h3>
 
       <ul>
-        <li>A minimum of several years of daily form practice</li>
-        <li>Deep understanding of Song (relaxation) in every joint</li>
+        <li>Years of daily slow form practice</li>
+        <li>Deep Song (relaxation) in every joint</li>
         <li>Established root and Central Equilibrium</li>
-        <li>Push hands experience to develop sensitivity and timing</li>
+        <li>Push hands experience for sensitivity and timing</li>
       </ul>
 
       <TipBlock variant="safety" title="Important Safety Warning">
-        <p>
-          Never attempt Fajin training without the guidance of a qualified
-          instructor. Incorrect practice can cause serious injury to the
-          lower back, knees, and shoulders. Fajin drills involve high-speed
-          joint loading and should only be performed after thorough warm-up
-          and with proper supervision.
-        </p>
+        Never attempt Fajin without a qualified instructor. Incorrect
+        practice can injure the lower back, knees, and shoulders. Always
+        warm up thoroughly.
       </TipBlock>
 
       <TipBlock variant="tip" title="The Paradox of Softness">
-        <p>
-          The greatest Fajin comes from the deepest relaxation. If you want
-          to develop explosive power, focus on becoming softer. The more
-          tension you release, the faster and more powerful your release
-          will ultimately become.
-        </p>
+        The greatest Fajin comes from the deepest relaxation. To develop
+        explosive power, focus on becoming softer.
       </TipBlock>
     </SectionLayout>
   )
